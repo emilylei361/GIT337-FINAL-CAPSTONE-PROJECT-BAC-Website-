@@ -53,24 +53,32 @@
     --link-weight: 500;
     --link-style: normal;
 
-    --brand: #8c1d40;
-    --accent: #ffc627;
-    --ink: #191919;
-    --paper: #fff;
+    --asu-maroon: #8c1d40;
+    --asu-yellow: #ffc627;
+    --asu-black: #191919;
+    --asu-white: #fff;
     --surface: #f1f1f1;
     --max: 70rem;
     --space: 1rem;
 }
 
-* {
-    box-sizing: border-box;
+*,*::before,*::after{
+    /* makes more intuitive sizing model for all elements*/ 
+    box-sizing: border-box; 
+    /* removes any default margins*/
+    margin: 0; 
+    /* removes any default padding*/
+    padding: 0; 
+    /* removes any default borders*/
+    border: 0; 
+    /* increases legibility of text, makes it look less cramped*/
+    line-height: 1.6;
 }
 
 body {
-    margin: 0;
-    color: var(--ink);
-    background: var(--paper);
-    
+    color: var(--asu-black);
+    background: var(--asu-white);
+
     /*font*/
     font-family: var(--body-family);
     font-weight: var(--body-weight);
@@ -94,16 +102,33 @@ body {
 }
 
 .site-header {
-    background: var(--brand);
-    color: var(--paper);
+    display: block;
+    align-items: center;       
+    justify-content: space-between;
+    background: var(--asu-black);
+    color: var(--asu-white);
     padding: var(--space);
 }
 
 .brand {
     color: inherit;
-    font-size: 1.25rem;
-    font-weight: 700;
     text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;                    
+
+    /*font*/
+    font-family: var(--h2-family);
+    font-weight: var(--h2-weight);
+    font-style: var(--h2-style);
+    font-size: var(--h2-size);
+    line-height: var(--h2-leading);
+    
+}
+
+.brand-logo {
+  height: 60px;                 /* adjust to taste */
+  width: auto;
 }
 
 .menu-button {
@@ -111,9 +136,9 @@ body {
     margin-top: .75rem;
     min-height: 2.75rem;
     padding: .5rem .9rem;
-    border: 2px solid var(--accent);
-    background: var(--accent);
-    color: var(--ink);
+    border: 2px solid var(--asu-yellow);
+    background: var(--asu-yellow);
+    color: var(--asu-black);
     font: inherit;
     font-weight: 700;
     cursor: pointer;
@@ -129,7 +154,7 @@ body {
 
 .nav-list a {
     display: block;
-    color: var(--paper);
+    color: var(--asu-white);
     padding: .75rem;
     text-decoration: none;
     transition: padding-left .15s ease;
@@ -140,11 +165,11 @@ body {
 .nav-list a:focus-visible {
     font-weight: bold;
     padding-left: 1.25rem;
-    outline: 2px solid var(--accent);
+    outline: 2px solid var(--asu-yellow);
     outline-offset: -2px;
 }
 .nav-list a[aria-current="page"] {
-    background: var(--paper);
+    background: var(--asu-maroon);
     color: var(--brand);
     font-weight: 700;
 }
@@ -164,5 +189,26 @@ main {
     min-height: 55vh;
     padding-block: 2rem;
 }
+.site-footer{
+    background: var(--asu-yellow) ;
+}
 
-/* TODO: add the relative-unit breakpoint justified in navigation-plan.html. */
+@media (min-width:90rem) {
+  .site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  .nav-list,
+  .js .nav-list[data-open] {
+    display: flex;
+    margin: 0;
+    flex-wrap: wrap;
+  }
+}
