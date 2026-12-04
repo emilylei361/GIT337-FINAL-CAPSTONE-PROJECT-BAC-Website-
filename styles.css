@@ -1,4 +1,58 @@
+@import url("https://use.typekit.net/azg5yru.css");
 :root {
+    /* Adobe font: Neue Haas Grotesk
+    * Source: Adobe Fonts (static)
+    * License: Commercial paid license through Adobe fonts/Adobe subscription
+    * Available weights: 15-95
+    * Available styles: Italic, Normal  (also categorized in Display and Text cuts)
+    * Font files: available through Adobe subscription, can access through third-party sites for personal use
+    * External service requests: Requests Neue Haas Grotesk from type foundry or third-party outside agency
+    */
+
+    /* Families */
+    --font-display: "neue-haas-grotesk-display", sans-serif;
+    --font-text: "neue-haas-grotesk-text", sans-serif;
+
+    /* Pull quote (Display 66 Medium Italic) */
+    --quote-family: var(--font-display);
+    --quote-weight: 500;
+    --quote-style: italic;
+    --quote-size: clamp(1.5rem, 2.5vw + 0.5rem, 2.25rem);
+    --quote-leading: 1.25;
+
+    /* H1 (Display 75 Bold) */
+    --h1-family: var(--font-display);
+    --h1-weight: 700;
+    --h1-style: normal;
+    --h1-size: clamp(2.5rem, 5vw + 1rem, 4.5rem);
+    --h1-leading: 1.05;
+
+    /* H2 (Display 65 Medium) */
+    --h2-family: var(--font-display);
+    --h2-weight: 600;
+    --h2-style: normal;
+    --h2-size: clamp(1.75rem, 3vw + 0.5rem, 2.75rem);
+    --h2-leading: 1.15;
+
+    /* Body (Text 55 Roman) */
+    --body-family: var(--font-text);
+    --body-weight: 400;
+    --body-style: normal;
+    --body-size: 1rem;
+    --body-leading: 1.6;
+
+    /* Figcaption (Text 56 Italic) */
+    --caption-family: var(--font-text);
+    --caption-weight: 400;
+    --caption-style: italic;
+    --caption-size: 0.8125rem;
+    --caption-leading: 1.4;
+
+    /* Links (Text 65 Medium) */
+    --link-family: var(--font-text);
+    --link-weight: 500;
+    --link-style: normal;
+
     --brand: #8c1d40;
     --accent: #ffc627;
     --ink: #191919;
@@ -16,7 +70,13 @@ body {
     margin: 0;
     color: var(--ink);
     background: var(--paper);
-    font: 1rem/1.5 Arial, sans-serif;
+    
+    /*font*/
+    font-family: var(--body-family);
+    font-weight: var(--body-weight);
+    font-style: var(--body-style);
+    font-size: var(--body-size);
+    line-height: var(--body-leading);
 }
 
 .skip-link {
