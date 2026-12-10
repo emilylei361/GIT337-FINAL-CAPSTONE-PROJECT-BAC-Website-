@@ -1,0 +1,395 @@
+@import url("https://use.typekit.net/azg5yru.css");
+
+:root {
+    /* Adobe font: Neue Haas Grotesk
+    * Source: Adobe Fonts (static)
+    * License: Commercial paid license through Adobe fonts/Adobe subscription
+    * Available weights: 15-95
+    * Available styles: Italic, Normal  (also categorized in Display and Text cuts)
+    * Font files: available through Adobe subscription, can access through third-party sites for personal use
+    * External service requests: Requests Neue Haas Grotesk from type foundry or third-party outside agency
+    */
+
+    /* Families */
+    --font-display: "neue-haas-grotesk-display", sans-serif;
+    --font-text: "neue-haas-grotesk-text", sans-serif;
+
+    /* Pull quote (Display 66 Medium Italic) */
+    --quote-family: var(--font-display);
+    --quote-weight: 500;
+    --quote-style: italic;
+    --quote-size: clamp(1.5rem, 2.5vw + 0.5rem, 2.25rem);
+    --quote-leading: 1.25;
+
+    /* H1 (Display 65 Medium) */
+    --h1-family: var(--font-display);
+    --h1-weight: 600;
+    --h1-style: normal;
+    --h1-size: clamp(2.5rem, 5vw + 1rem, 4.5rem);
+    --h1-leading: 1.05;
+
+    /* H2 (Display 65 Medium) */
+    --h2-family: var(--font-display);
+    --h2-weight: 600;
+    --h2-style: normal;
+    --h2-size: 1.5rem;
+    --h2-leading: 1.15;
+
+    /* Body (Text 55 Roman) */
+    --body-family: var(--font-text);
+    --body-weight: 400;
+    --body-style: normal;
+    --body-size: 1rem;
+    --body-leading: 1.6;
+
+    /* Figcaption (Text 56 Italic) */
+    --caption-family: var(--font-text);
+    --caption-weight: 400;
+    --caption-style: italic;
+    --caption-size: 0.8125rem;
+    --caption-leading: 1.4;
+
+    /* Links (Text 65 Medium) */
+    --link-family: var(--font-text);
+    --link-weight: 500;
+    --link-style: normal;
+
+    --asu-maroon: #8c1d40;
+    --asu-yellow: #ffc627;
+    --asu-black: #191919;
+    --asu-white: #fff;
+    --asu-grey: #e3e3e3;
+    --yellow-transition:#fff6d7;
+    --max: 70rem;
+    --space: 1rem;
+}
+
+*,
+*::before,
+*::after {
+    /* makes more intuitive sizing model for all elements*/
+    box-sizing: border-box;
+    /* removes any default margins*/
+    margin: 0;
+    /* removes any default padding*/
+    padding: 0;
+    /* removes any default borders*/
+    border: 0;
+    /* increases legibility of text, makes it look less cramped*/
+    line-height: 1.6;
+}
+
+body {
+    color: var(--asu-black);
+    background: var(--asu-white);
+    margin: 0;
+
+    /*font*/
+    font-family: var(--body-family);
+    font-weight: var(--body-weight);
+    font-style: var(--body-style);
+    font-size: var(--body-size);
+    line-height: var(--body-leading);
+
+}
+
+.skip-link {
+    position: absolute;
+    left: .5rem;
+    top: -6rem;
+    z-index: 20;
+    background: var(--paper);
+    color: var(--ink);
+    padding: .75rem;
+}
+
+.skip-link:focus {
+    top: .5rem;
+}
+
+.site-header {
+    display: block;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--asu-black);
+    color: var(--asu-white);
+    padding: var(--space);
+}
+
+.brand {
+    color: inherit;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    /*font*/
+    font-family: var(--h2-family);
+    font-weight: var(--h2-weight);
+    font-style: var(--h2-style);
+    font-size: var(--h2-size);
+    line-height: var(--h2-leading);
+
+}
+
+.brand-logo {
+    height: 60px;
+    width: auto;
+}
+
+
+.menu-button {
+    /* TODO: native button appearance, focus, and comfortable target. */
+    margin-top: .75rem;
+    min-height: 2.75rem;
+    padding: .5rem .9rem;
+    border: 2px solid var(--asu-yellow);
+    background: var(--asu-yellow);
+    color: var(--asu-black);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.nav-list {
+    list-style: none;
+    margin: .75rem 0 0;
+    padding: 0;
+    /* TODO: narrow layout. */
+    display: grid;
+}
+
+.nav-list a {
+    display: block;
+    color: var(--asu-white);
+    padding: .75rem;
+    text-decoration: none;
+    transition: padding-left .15s ease;
+}
+
+/* TODO: hover, focus-visible, active, and aria-current styles. */
+.nav-list a:hover,
+.nav-list a:focus-visible {
+    font-weight: bold;
+    padding-left: 1.25rem;
+    outline: 2px solid var(--asu-yellow);
+    outline-offset: -2px;
+}
+
+.nav-list a[aria-current="page"] {
+    background: var(--asu-maroon);
+    color: var(--brand);
+    font-weight: 700;
+}
+
+/* TODO: hide only the enhanced, collapsed narrow list. */
+.js .nav-list[data-open="false"] {
+    display: none;
+}
+
+h1,
+h2,
+p {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+h1 {
+    width: fit-content;
+    color: var(--asu-black);
+    background: var(--asu-yellow);
+    padding: 0 .5rem 0 .5rem;
+}
+
+h2 {
+    width: fit-content;
+    color: var(--asu-white);
+    background: var(--asu-maroon);
+    padding: 0 .5rem 0 .5rem;
+}
+
+.main-header {
+    background-image:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("Visual_Assets/hero-image.jpg");
+    background-size: cover;        /* fill the whole area */
+    background-position: top;   /* DO NOT CENTER */
+    background-repeat: no-repeat;  
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    h1{
+    color: var(--asu-white);
+    padding:1rem;   
+    font-size: clamp(1.25rem, 4rem, 4rem);
+    text-decoration: underline;
+    text-underline-offset: 1rem;
+    text-decoration-color: var(--asu-yellow);
+    background-color: transparent;
+    max-width: 100%;
+    margin:auto;
+    }
+}
+
+.main-top{
+    display:block;
+    max-width: 90rem;
+    margin: auto;
+}
+
+.pull-quote{
+    padding:1rem;
+    border-inline-start:.4rem solid var(--asu-black);
+    font-size:1.2rem;
+    background:var(--asu-yellow);
+}
+
+.student-org-grid-view{
+    display: grid;
+    gap: 2rem;
+    max-width: 90rem;
+    margin: auto;
+    padding: var(--space-3);
+    grid-template-columns:1fr 1fr;   
+}
+figure img {
+    width: 100%;        /* span the full width of the figure */
+    height: auto;       /* keep the original aspect ratio */
+    display: block;     /* removes the small gap that appears below inline images */
+}
+.main-bottom{
+    display: grid;
+    gap: 2rem;
+    max-width: 90rem;
+    margin: auto;
+    padding: var(--space-3);
+    margin-top: 2rem;
+}
+
+article {
+    min-width: 0;
+}
+
+article section {
+    display: flow-root;
+    scroll-margin-block-start: 6rem;
+}
+
+.category-guide {
+    align-self: start;
+    padding: 1rem;
+    border: 1px solid var(--asu-maroon);
+    background: var(--asu-yellow);
+}
+
+.category-guide a {
+    display: block;
+    padding: .75rem 1rem;
+    text-decoration: none;
+    color: var(--asu-black);
+    background: var(--asu-white);
+    margin-top: 1rem;
+    border-radius: 1.75rem;
+}
+
+
+.category-guide h2{
+    margin:0;
+}
+
+figcaption {
+    margin: 1rem;
+    font-family: var(--caption-family);
+    font-weight: var(--caption-weight);
+    font-style: var(--caption-style);
+    font-size: var(--caption-size);
+    line-height: var(--caption-leading);
+}
+
+.student-org-card h2{
+    text-decoration: underline;
+    color: var(--asu-black);
+    background: var(--asu-yellow);
+    text-underline-offset: 4px;
+}
+.site-footer {
+    background: var(--asu-yellow);
+}
+
+
+/*sticky legend*/
+@media (min-width:52rem){
+    /*creates the separated columns view*/
+    .main-bottom{
+        grid-template-columns:14rem 1fr;   
+    }  
+    .category-guide{
+        position:sticky;
+        inset-block-start:1rem;
+        z-index:var(--layer-sticky);
+    }
+    .pull-quote{
+        position:relative;
+        z-index:var(--layer-raised);
+        background:var(--asu-yellow);
+    }
+
+}
+
+/*drop-down menu for Student Orgs Page*/
+summary {
+    cursor: pointer;
+    font-weight: 700;
+    width: fit-content;
+    color: var(--asu-white);
+    background: var(--asu-maroon);
+    padding: 0 .5rem 0 .5rem;
+    margin-top: 1rem;
+}
+.confirmation {
+    padding: 1rem;
+    border-inline-start: .4rem solid var(--asu-maroon);
+    background: linear-gradient(90deg, var(--yellow-transition), var(--asu-white));
+}
+@keyframes reveal-confirmation {
+    from {
+        opacity: 0;
+        transform: translateY(-.5rem);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@media (prefers-reduced-motion:no-preference) {
+    .action {
+        transition: transform 160ms ease-out, box-shadow 160ms ease-out;
+    }
+    details[open] .confirmation {
+        animation: reveal-confirmation 240ms ease-out both;
+    }
+}
+
+
+
+/* CSS styling for min width before Menu button compresses */
+@media (min-width:75rem) {
+    .site-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+    }
+
+    .menu-button {
+        display: none;
+    }
+
+    .nav-list,
+    .js .nav-list[data-open] {
+        display: flex;
+        margin: 0;
+        flex-wrap: wrap;
+    }
+}

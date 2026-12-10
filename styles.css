@@ -20,9 +20,9 @@
     --quote-size: clamp(1.5rem, 2.5vw + 0.5rem, 2.25rem);
     --quote-leading: 1.25;
 
-    /* H1 (Display 75 Bold) */
+    /* H1 (Display 65 Medium) */
     --h1-family: var(--font-display);
-    --h1-weight: 700;
+    --h1-weight: 600;
     --h1-style: normal;
     --h1-size: clamp(2.5rem, 5vw + 1rem, 4.5rem);
     --h1-leading: 1.05;
@@ -31,7 +31,7 @@
     --h2-family: var(--font-display);
     --h2-weight: 600;
     --h2-style: normal;
-    --h2-size: clamp(1.75rem, 3vw + 0.5rem, 2.75rem);
+    --h2-size:1.5rem;
     --h2-leading: 1.15;
 
     /* Body (Text 55 Roman) */
@@ -57,9 +57,10 @@
     --asu-yellow: #ffc627;
     --asu-black: #191919;
     --asu-white: #fff;
-    --surface: #f1f1f1;
+    --asu-grey: #e3e3e3;
     --max: 70rem;
     --space: 1rem;
+    --line-height: 2.3;
 }
 
 *,*::before,*::after{
@@ -78,6 +79,7 @@
 body {
     color: var(--asu-black);
     background: var(--asu-white);
+    margin:0;
 
     /*font*/
     font-family: var(--body-family);
@@ -85,6 +87,7 @@ body {
     font-style: var(--body-style);
     font-size: var(--body-size);
     line-height: var(--body-leading);
+
 }
 
 .skip-link {
@@ -127,9 +130,10 @@ body {
 }
 
 .brand-logo {
-  height: 60px;                 /* adjust to taste */
+  height: 60px;                
   width: auto;
 }
+
 
 .menu-button {
     /* TODO: native button appearance, focus, and comfortable target. */
@@ -178,22 +182,224 @@ body {
     display: none;
 }
 
+h1,h2,p{
+    margin-top:2rem;
+    margin-bottom:2rem;
+}
+h1{
+    width: fit-content;
+    color: var(--asu-black);
+    background: var(--asu-yellow); 
+    padding: 0 1rem 0 .5rem;
+}
+h2{
+    width: fit-content;
+    color: var(--asu-white);
+    background: var(--asu-maroon); 
+    padding: 0 .5rem 0 .5rem;    
+}
+.card h2{
+    width:auto;
+}
 
 main,
 footer {
-    width: min(100% - 2rem, var(--max));
-    margin-inline: auto;
+    margin: 2rem;
 }
 
-main {
-    min-height: 55vh;
-    padding-block: 2rem;
+.main-header {
+    background-image:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("Visual_Assets/hero-image.jpg");
+    background-size: cover;        /* fill the whole area */
+    background-position: top;   /* DO NOT CENTER */
+    background-repeat: no-repeat;  
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    h1{
+    color: var(--asu-white);
+    padding:1rem;   
+    font-size: clamp(1.25rem, 4rem, 4rem);
+    text-decoration: underline;
+    text-underline-offset: 1rem;
+    text-decoration-color: var(--asu-yellow);
+    background-color: transparent;
+    max-width: 100%;
+    margin:auto;
+    }
+}
+.main-content{
+    h1{
+    width: fit-content;
+    color: var(--asu-black);
+    background: var(--asu-yellow); 
+    padding: 0 1rem 0 .5rem;
+    }
+    h2{
+    width: fit-content;
+    color: var(--asu-white);
+    background: var(--asu-maroon); 
+    padding: 0 .5rem 0 .5rem;    
+    }
+}
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    align-items: start;
+}
+.about-grid img{
+display:block;
+}
+
+.video-wrap {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    width: 100%;
+    align-self: center;
+}
+
+.video-wrap iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.ASU-brand-image{
+    width:min(45%,18rem);
+    margin:0 1rem 1rem 1rem;
+}
+    
+
+caption{
+        margin:1rem;
+        font-family: var(--caption-family);
+        font-weight: var(--caption-weight);
+        font-style: var(--caption-style);
+        font-size: var(--caption-size);
+        line-height: var(--caption-leading);
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 cards per row */
+  gap: 20px;
+}
+
+.card {
+  background: var(--asu-white);
+  border: 1px solid var(--asu-maroon);
+  border-radius: 10px;
+  padding: 20px;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.barchart-SVG,.data-table{
+    margin-top:1.5rem;
+}
+    
+table{
+    width:100%;
+    min-width:46rem;
+    border-collapse:collapse;
+    table-layout: fixed;
+    .data-table-caption{
+        font:inherit;
+    }
+    
+}
+th,td{
+    padding:.75rem;
+    border:1px solid var(--asu-black);
+    text-align:left;
+    overflow-wrap: normal; 
+}
+tr.grey{
+    background:var(--asu-grey);
+}
+th:first-child{
+    width:135px;
+}
+thead{
+    background:var(--asu-yellow);
+}
+td{
+    text-align:right;
+}
+
+.socials{
+    background-color: var(--asu-yellow);
+    margin: 2rem;
+    h1{
+    width: fit-content;
+    color: var(--asu-white);
+    background: var(--asu-black); 
+    padding: 0 1rem 0 .5rem;
+    }
 }
 .site-footer{
     background: var(--asu-yellow) ;
 }
 
-@media (min-width:90rem) {
+/*drop-down menu for Student Orgs Page*/
+summary {
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.confirmation {
+  padding: 1rem;
+  border-inline-start: .4rem solid var(--maroon);
+  background: linear-gradient(90deg, #fff6d7, var(--paper));
+}
+
+@keyframes reveal-confirmation {
+  from {
+    opacity: 0;
+    transform: translateY(-.5rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion:no-preference) {
+  .action {
+    transition: transform 160ms ease-out, box-shadow 160ms ease-out;
+  }
+  details[open] .confirmation {
+    animation: reveal-confirmation 240ms ease-out both;
+  }
+}
+
+/* signature-events.html : change hover and focus states for cards in */
+.card:hover,
+.card:focus-within {
+    background: var(--asu-maroon);
+    color: var(--asu-white);
+}
+
+.card:hover h2,
+.card:focus-within h2 {
+    background: var(--asu-black);
+    color: var(--asu-yellow);
+}
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+}
+
+
+
+/* CSS styling for min width before Menu button compresses */
+@media (min-width:75rem) {
   .site-header {
     display: flex;
     align-items: center;
@@ -211,4 +417,26 @@ main {
     margin: 0;
     flex-wrap: wrap;
   }
+}
+
+/* stacks index.html grid items for mobile view*/
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* image wrapping for index.html*/
+@media (min-width:48em){
+    .ASU-brand-image{
+        float:left;
+        width:15rem;
+        margin:1rem 1.25rem 1rem 0;
+    }
+}
+@supports (shape-outside:circle(48%) border-box){
+    .ASU-brand-image{
+        shape-outside:circle(48%) border-box;
+        shape-margin:1rem;
+    }   
 }
