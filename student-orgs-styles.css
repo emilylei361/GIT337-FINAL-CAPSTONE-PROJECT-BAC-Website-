@@ -231,7 +231,32 @@ h2 {
     margin:auto;
     }
 }
-
+/*  Different hero images for each page*/
+#index{
+    background-image:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("Visual_Assets/hero-image.jpg");
+}
+#student-orgs{
+    background-image:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("Visual_Assets/id\ =\ \"student-orgs\".JPG");
+}
+#sig-events{
+    background-image:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("Visual_Assets/id\ =\ \"sig-events\".JPG");
+}
+#facts-figures{
+    background-image:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("Visual_Assets/id\ =\ \"facts-figures\".jpeg");
+}
+#connect{
+    background-image:
+        linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)),
+        url("Visual_Assets/id\ =\ \"connect-with-us\".JPG");
+}
 .main-top{
     display:block;
     max-width: 90rem;
@@ -254,7 +279,7 @@ h2 {
     grid-template-columns:1fr 1fr;   
 }
 figure img {
-    width: 100%;        /* span the full width of the figure */
+    width: 100%;        /* span the full width of the figure container*/
     height: auto;       /* keep the original aspect ratio */
     display: block;     /* removes the small gap that appears below inline images */
 }

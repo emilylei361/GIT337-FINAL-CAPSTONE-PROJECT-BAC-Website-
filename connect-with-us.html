@@ -9,7 +9,7 @@
     <script src="navigation.js" defer></script>
 </head>
 
-<body>
+<body id="gray-body">
     <a class="skip-link" href="#main">Skip to main content</a>
     <header class="site-header">
         <a class="brand" href="index.html">
@@ -27,51 +27,106 @@
             </ul>
         </nav>
     </header>
+    <section class="main-header" id="connect">
+        <h1>Connect with Us</h1>
+    </section>
     <main id="main">
-        <h1>Connect with BAC</h1>
-        <section class="socials">
-            
-            Socials
-                ASU SunDevil Central
-                Instagram
-                LinkedIn
-        </section>
-        <section class="contact-team">
-            Contact the Team 
-        </section>
-        <section class="form">
-            Have a Question?
+
+        <div id="contact-first-section">
+            <section class="section-0">
+                <h2>Where You Can Find Us</h2>
+                <div><a href="https://sundevilcentral.eoss.asu.edu/bac/home/" target="_blank" title="SunDevilCentral"
+                        label="SunDevilCentral"><img class="icons" src="Visual_Assets/sundevilcentral.JPG"
+                            alt="computer icon"></img></a>
+                    <p>SunDevilCentral</p>
+                </div>
+                <div><a href="https://www.linkedin.com/in/blackafricancoalition" target="_blank" title="SunDevilCentral"
+                        label="SunDevilCentral"><img class="icons" src="Visual_Assets/LinkedIn-logo.JPG"
+                            alt="LinkedIn icon"></img></a>
+                    <p>LinkedIn</p>
+                </div>
+                <div><a href="https://www.instagram.com/blackafricancoalition/?hl=en" target="_blank"
+                        title="SunDevilCentral" label="SunDevilCentral"><img class="icons"
+                            src="Visual_Assets/IG-logo.JPG" alt="Instagram icon"></img></a>
+                    <p>Instagram</p>
+                </div>
+            </section>
+            <section class="section-1">
+                <h2>Contact the Team</h2>
+                <section class="section-1-grid">
+                    <div>
+                        <img class="icons" src="Visual_Assets/maya-president1.jpeg"
+                            alt="Head shot of Co-President Maya Richman" width="200" height="200">
+                        <h2>Maya Richman</h2>
+                        <p>Co-President</p>
+                        <p><a href="mailto:mrichma2@asu.edu">mrichma2@asu.edu</a></p>
+                    </div>
+                    <div>
+                        <img class="icons" src="Visual_Assets/marvin-president2.jpg"
+                            alt="Head shot of Co-President Marvin Andrea" width="200" height="200">
+                        <h2>Marvin Andrea</h2>
+                        <p>Co-President</p>
+                        <p><a href="mailto:mandrea7@asu.edu">mandrea7@asu.edu</a></p>
+                    </div>
+                    <div>
+                        <img class="icons" src="Visual_Assets/taylor-VP1.jpeg"
+                            alt="Head shot of Co-Vice President Taylor Fields" width="200" height="200">
+                        <h2>Taylor Fields</h2>
+                        <p>Co-Vice President</p>
+                        <p><a href="mailto:tkfields@asu.edu">tkfields@asu.edu</a></p>
+                    </div>
+                    <div>
+                        <img class="icons" src="Visual_Assets/raema-VP2.jpeg"
+                            alt="Head shot of Co-Vice President Raema Mekuria" width="200" height="200">
+                        <h2>Raema Mekuria</h2>
+                        <p>Co-Vice President</p>
+                        <p><a href="mailto:rmekuria@asu.edu">rmekuria@asu.edu</a></p>
+                    </div>
+                                </section>
+                </section>
+        </div>
+
+
+        <section class="specimen">
+            <h2>Have a Question?</h2>
             <form action="" method="get">
                 <fieldset>
-                    <legend>Contact information</legend>                  
+                    <legend>Contact information</legend>
                     <div class="field">
                         <label for="first-name">First Name (required)</label>
-                        <input id="first-name" name="first-name" type="text" autocomplete="given-name" inputmode = "text" maxlength="50" required>
+                        <input id="first-name" name="first-name" type="text" autocomplete="given-name" inputmode="text"
+                            maxlength="50" required>
                     </div>
                     <div class="field">
                         <label for="last-name">Last Name (required)</label>
-                        <input id="last-name" name="last-name" type="text" autocomplete="family-name" inputmode = "text" maxlength="50" required>
+                        <input id="last-name" name="last-name" type="text" autocomplete="family-name" inputmode="text"
+                            maxlength="50" required>
                     </div>
                     <div class="field">
                         <label for="email">Email address (required)</label>
-                        <input id="email" name="email" type="email" autocomplete="email" inputmode = "email" required>
+                        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
                     </div>
                 </fieldset>
                 <fieldset>
                     <legend>Inquiry Type</legend>
                     <p>Please select the field(s) your inquiry relates to. If none apply, select "Something Else".</p>
                     <div class="confirmation-field">
-                        <input type="checkbox" id="sponsorship" name="inquiry-type-selection" aria-describedby="sponsorship-selection">
-                        <label for="sponsorship">Potential Sponsorship/Partnership</label> 
+                        <input type="checkbox" id="sponsorship" name="inquiry-type-selection"
+                            aria-describedby="sponsorship-selection">
+                        <label for="sponsorship">Potential Sponsorship/Partnership</label>
 
-                        <input type="checkbox" id="coalition-collab" name="inquiry-type-selection" aria-describedby="coalition-collab-selection">    
-                        <label for="coalition-collab">Coalition Collaboration (Please only select this if you are currently an officer/director on another ASU Coalition)</label>   
+                        <input type="checkbox" id="coalition-collab" name="inquiry-type-selection"
+                            aria-describedby="coalition-collab-selection">
+                        <label for="coalition-collab">Coalition Collaboration (Please only select this if you are
+                            currently an officer/director on another ASU Coalition)</label>
 
-                        <input type="checkbox" id="student-org" name="inquiry-type-selection" aria-describedby="student-org-selection">
-                        <label for="student-org">Student Organization Initiation</label>   
+                        <input type="checkbox" id="student-org" name="inquiry-type-selection"
+                            aria-describedby="student-org-selection">
+                        <label for="student-org">Student Organization Initiation</label>
 
-                        <input type="checkbox" id="other" name="inquiry-type-selection" aria-describedby="other-selection">
-                        <label for="other">Something Else</label>                   
+                        <input type="checkbox" id="other" name="inquiry-type-selection"
+                            aria-describedby="other-selection">
+                        <label for="other">Something Else</label>
                     </div>
                 </fieldset>
                 <fieldset>
@@ -79,7 +134,7 @@
                     <p id="student-question">Please select the option that applies to you:</p>
                     <label class="choice">
                         <input type="radio" id="ASU+BAC" name="status" value="ASU+BAC" required>
-                        I am currently BOTH an ASU student and member of BAC. 
+                        I am currently BOTH an ASU student and member of BAC.
                     </label>
                     <label class="choice">
                         <input type="radio" id="ASU" name="status" value="ASU">
@@ -87,14 +142,16 @@
                     </label>
                     <label class="choice">
                         <input type="radio" id="Neither" name="status" value="Neither">
-                        I am NEITHER an ASU student or member of BAC. 
+                        I am NEITHER an ASU student or member of BAC.
                     </label>
                 </fieldset>
-              
-                <fieldset>  
-                        <legend>Questions or Comments</legend>
-                        <p class="help" id="textarea-help">Please specify any questions, comments, or concerns. You can expect a response within 24-48 business hours. Maximum 800 characters. </p>
-                        <textarea id="user-comments" name="user-comments" aria-describedby="textarea-help" maxlength="800" placeholder="For example: Will there food provided?"></textarea>
+
+                <fieldset>
+                    <legend>Questions or Comments</legend>
+                    <p class="help" id="textarea-help">Please specify any questions, comments, or concerns. You can
+                        expect a response within 24-48 business hours. Maximum 800 characters. </p>
+                    <textarea id="user-comments" name="user-comments" aria-describedby="textarea-help" maxlength="800"
+                        placeholder="For example: Will there food provided?"></textarea>
                 </fieldset>
                 <button type="submit">Submit</button>
             </form>
