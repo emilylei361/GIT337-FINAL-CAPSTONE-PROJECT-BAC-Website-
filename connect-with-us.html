@@ -82,80 +82,87 @@
                         <p>Co-Vice President</p>
                         <p><a href="mailto:rmekuria@asu.edu">rmekuria@asu.edu</a></p>
                     </div>
-                                </section>
                 </section>
+            </section>
         </div>
 
-
-        <section class="specimen">
-            <h2>Have a Question?</h2>
-            <form action="" method="get">
-                <fieldset>
-                    <legend>Contact information</legend>
-                    <div class="field">
-                        <label for="first-name">First Name (required)</label>
-                        <input id="first-name" name="first-name" type="text" autocomplete="given-name" inputmode="text"
-                            maxlength="50" required>
-                    </div>
-                    <div class="field">
-                        <label for="last-name">Last Name (required)</label>
-                        <input id="last-name" name="last-name" type="text" autocomplete="family-name" inputmode="text"
-                            maxlength="50" required>
-                    </div>
-                    <div class="field">
-                        <label for="email">Email address (required)</label>
-                        <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
-                    </div>
-                </fieldset>
-                <fieldset>
-                    <legend>Inquiry Type</legend>
-                    <p>Please select the field(s) your inquiry relates to. If none apply, select "Something Else".</p>
-                    <div class="confirmation-field">
+        <form action="" method="get">
+            <fieldset id="form-header">
+                <h1>Have a Question?</h1>
+                <p>Feel free to fill out the form below and expect a response from 24-48 business hours:</p>
+            </fieldset>
+            <fieldset>
+                <legend>Contact information</legend>
+                <div class="field">
+                    <label for="first-name">First Name (required)</label>
+                    <input id="first-name" name="first-name" type="text" autocomplete="given-name" inputmode="text"
+                        maxlength="50" required>
+                </div>
+                <div class="field">
+                    <label for="last-name">Last Name (required)</label>
+                    <input id="last-name" name="last-name" type="text" autocomplete="family-name" inputmode="text"
+                        maxlength="50" required>
+                </div>
+                <div class="field">
+                    <label for="email">Email address (required)</label>
+                    <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Inquiry Type</legend>
+                <p>Please select the field(s) your inquiry relates to. If none apply, select "Something Else".</p>
+                <div class="confirmation-field">
+                    <div>
                         <input type="checkbox" id="sponsorship" name="inquiry-type-selection"
                             aria-describedby="sponsorship-selection">
                         <label for="sponsorship">Potential Sponsorship/Partnership</label>
+                    </div>
 
+                    <div>
                         <input type="checkbox" id="coalition-collab" name="inquiry-type-selection"
                             aria-describedby="coalition-collab-selection">
                         <label for="coalition-collab">Coalition Collaboration (Please only select this if you are
                             currently an officer/director on another ASU Coalition)</label>
+                    </div>
 
+                    <div>
                         <input type="checkbox" id="student-org" name="inquiry-type-selection"
                             aria-describedby="student-org-selection">
                         <label for="student-org">Student Organization Initiation</label>
+                    </div>
 
-                        <input type="checkbox" id="other" name="inquiry-type-selection"
-                            aria-describedby="other-selection">
+                    <div>
+                        <input type="checkbox" id="other" name="inquiry-type-selection" aria-describedby="other-selection">
                         <label for="other">Something Else</label>
                     </div>
-                </fieldset>
-                <fieldset>
-                    <legend>Student Status</legend>
-                    <p id="student-question">Please select the option that applies to you:</p>
-                    <label class="choice">
-                        <input type="radio" id="ASU+BAC" name="status" value="ASU+BAC" required>
-                        I am currently BOTH an ASU student and member of BAC.
-                    </label>
-                    <label class="choice">
-                        <input type="radio" id="ASU" name="status" value="ASU">
-                        I am ONLY an ASU student.
-                    </label>
-                    <label class="choice">
-                        <input type="radio" id="Neither" name="status" value="Neither">
-                        I am NEITHER an ASU student or member of BAC.
-                    </label>
-                </fieldset>
+                </div>
+            </fieldset>
+            <fieldset>
+                <legend>Student Status</legend>
+                <p id="student-question">Please select the option that applies to you:</p>
+                <label class="choice">
+                    <input type="radio" id="ASU+BAC" name="status" value="ASU+BAC" required>
+                    I am currently BOTH an ASU student and member of BAC.
+                </label>
+                <label class="choice">
+                    <input type="radio" id="ASU" name="status" value="ASU">
+                    I am ONLY an ASU student.
+                </label>
+                <label class="choice">
+                    <input type="radio" id="Neither" name="status" value="Neither">
+                    I am NEITHER an ASU student or member of BAC.
+                </label>
+            </fieldset>
 
-                <fieldset>
-                    <legend>Questions or Comments</legend>
-                    <p class="help" id="textarea-help">Please specify any questions, comments, or concerns. You can
-                        expect a response within 24-48 business hours. Maximum 800 characters. </p>
-                    <textarea id="user-comments" name="user-comments" aria-describedby="textarea-help" maxlength="800"
-                        placeholder="For example: Will there food provided?"></textarea>
-                </fieldset>
-                <button type="submit">Submit</button>
-            </form>
-        </section>
+            <fieldset>
+                <legend>Questions or Comments</legend>
+                <p class="help" id="textarea-help">Please specify any questions, comments, or concerns. You can
+                    expect a response within 24-48 business hours. Maximum 800 characters. </p>
+                <textarea id="user-comments" name="user-comments" aria-describedby="textarea-help" maxlength="800"
+                    placeholder="For example: I'm currently the president of a club that would align with BAC's ideals. What's the process of initiation like?"></textarea>
+            </fieldset>
+            <button type="submit">Submit</button>
+        </form>
     </main>
     <footer>
         <p>&copy; 2026 Black African Coalition at ASU</p>

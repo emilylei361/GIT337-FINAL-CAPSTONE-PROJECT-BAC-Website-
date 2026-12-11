@@ -63,6 +63,41 @@
     --max: 70rem;
     --space: 1rem;
 }
+/* ========================================== */
+/* Prevent overflow */
+img,
+svg,
+video{
+    max-width: 100%;
+}
+
+img{
+    height: auto;
+}
+
+h1,
+h2,
+p,
+a,
+legend{
+    overflow-wrap: anywhere; 
+}
+
+h1,
+h2{
+    max-width: 100%;          
+}
+
+fieldset{
+    min-width: 0;
+}
+
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+/* ========================================== */
 
 *,
 *::before,
@@ -98,8 +133,8 @@ body {
     left: .5rem;
     top: -6rem;
     z-index: 20;
-    background: var(--paper);
-    color: var(--ink);
+    background: var(--asu-white);
+    color: var(--asu-black);
     padding: .75rem;
 }
 
@@ -178,7 +213,7 @@ body {
 
 .nav-list a[aria-current="page"] {
     background: var(--asu-maroon);
-    color: var(--brand);
+    color: var(--asu-yellow);
     font-weight: 700;
 }
 
