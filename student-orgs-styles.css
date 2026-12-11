@@ -257,7 +257,7 @@ h2 {
     h1{
     color: var(--asu-white);
     padding:1rem;   
-    font-size: clamp(1.25rem, 4rem, 4rem);
+    font-size: clamp(2rem, 8vw, 4rem);
     text-decoration: underline;
     text-underline-offset: 1rem;
     text-decoration-color: var(--asu-yellow);

@@ -274,7 +274,7 @@ footer {
     h1 {
         color: var(--asu-white);
         padding: 1rem;
-        font-size: clamp(1.25rem, 4rem, 4rem);
+        font-size: clamp(2rem, 8vw, 4rem);
         text-decoration: underline;
         text-underline-offset: 1rem;
         text-decoration-color: var(--asu-yellow);
@@ -611,7 +611,7 @@ button:focus-visible {
 }
 
 button:focus-visible {
-    outline: .2rem solid var(--focus);
+    outline: 1rem solid var(--asu-yellow);
     outline-offset: .2rem;
 }
 
